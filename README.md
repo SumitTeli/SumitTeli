@@ -1,27 +1,49 @@
-<h1 align="center">Hi 👋, I'm Sumit Teli</h1>
-<h3 align="center">A passionate Software developer from India</h3>
+<p><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
+  <img src="assets/hero-light.svg" width="100%" alt="Sumit Teli, software engineer. I build AI products and the systems behind them.">
+</picture></p>
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=sumitteli&label=Profile%20views&color=0e75b6&style=flat" alt="sumitteli" /> </p>
+M.S. Computer Science, Cal State Long Beach (December 2026). **Looking for full-time software and AI engineering roles**, open to relocating anywhere in the US.
 
-- 🔭 I’m currently working on **Employee Management System**
+[Email me](mailto:teli.sumitme@gmail.com) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/telisumit)
 
-- 🌱 I’m currently learning **Python , JavaScript , CPP**
+<br>
 
-- 👯 I’m looking to collaborate on **Full Stack Development**
+## UCLA Health: software for three hospitals
 
-- 💬 Ask me about **Java , PHP , Python , HTML , CSS**
+<p><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/impact-dark.svg">
+  <img src="assets/impact-light.svg" width="100%" alt="Item lookups cut from 3 seconds to 3 milliseconds. Supply processing 60 to 70 percent faster. $22.9M in reprocessable spend found.">
+</picture></p>
 
-- 📫 How to reach me **Sumit.study.in@gmail.com**
+A barcode-scanning app that replaced spreadsheets, fast APIs over the item catalog, and a data pipeline that matches 1.48M order lines to vendor catalogs.
 
-- ⚡ Fun fact **I am Gamer**
+`Python` `SQL Server` `Flask`
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://twitter.com/sumitteli8" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="sumitteli8" height="30" width="40" /></a>
-<a href="https://fb.com/sumitteli" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="sumitteli" height="30" width="40" /></a>
-<a href="https://instagram.com/sumit_.ig" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="sumit_.ig" height="30" width="40" /></a>
-<a href="https://www.hackerrank.com/sumitteli" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/hackerrank.svg" alt="sumitteli" height="30" width="40" /></a>
-</p>
+<br>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://developer.android.com" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original-wordmark.svg" alt="android" width="40" height="40"/> </a> <a href="https://aws.amazon.com" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/> </a> <a href="https://www.blender.org/" target="_blank"> <img src="https://download.blender.org/branding/community/blender_community_badge_white.svg" alt="blender" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://dotnet.microsoft.com/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/dot-net/dot-net-original-wordmark.svg" alt="dotnet" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.adobe.com/in/products/illustrator.html" target="_blank"> <img src="https://www.vectorlogo.zone/logos/adobe_illustrator/adobe_illustrator-icon.svg" alt="illustrator" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.oracle.com/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/oracle/oracle-original.svg" alt="oracle" width="40" height="40"/> </a> <a href="https://www.php.net" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="php" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://unity.com/" target="_blank"> <img src="https://www.vectorlogo.zone/logos/unity3d/unity3d-icon.svg" alt="unity" width="40" height="40"/> </a> <a href="https://www.vagrantup.com/" target="_blank"> <img src="https://www.vectorlogo.zone/logos/vagrantup/vagrantup-icon.svg" alt="vagrant" width="40" height="40"/> </a> </p>
+## Slipstream: talk to your Mac and it does the work
+
+<a href="https://github.com/SumitTeli/slipstream"><img src="https://raw.githubusercontent.com/SumitTeli/slipstream/HEAD/docs/images/demo-flights.gif" width="100%" alt="Slipstream finding flights to Tokyo from a spoken request, then filtering to nonstop"></a>
+
+Say what you want. It reads the screen, clicks, types and fills forms, then checks its own work. It asks before sending, buying or deleting anything, and your voice never leaves the Mac.
+
+`Swift` `Claude API` `On-device speech` &nbsp; **[See the code](https://github.com/SumitTeli/slipstream)**
+
+<br>
+
+## AICodingRound: practice for interviews that allow AI
+
+<a href="https://aicodinground.com"><img src="assets/aicodinground.png" width="100%" alt="AICodingRound homepage with its browser code editor"></a>
+
+Fix a real bug in a real codebase, with an AI assistant beside you, then get a graded report. I launched it in 12 days, and 40 people signed up in one day.
+
+`TypeScript` `Next.js` `Fastify` `Docker` `Terraform` &nbsp; **[Try it](https://aicodinground.com)**
+
+<br>
+
+## More work
+
+- **Regent**: AI product that plans, scripts, renders and posts videos for Instagram creators. Next.js, Python, PostgreSQL
+- **[LLM request scheduler](https://github.com/SumitTeli/accelerator-aware-llm-optimizer)**: sends each AI request to the worker expected to finish it first, with a live monitor
+- **[Transformer benchmarks](https://github.com/SumitTeli/Benchmarking-Transformer-Layers)**: compares speed and memory use on CPU, NVIDIA and Apple hardware, with a paper
